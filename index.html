@@ -564,7 +564,7 @@
 
             <div class="rules-box">
                 <strong>⚠️ Quy định phòng thi:</strong><br>
-                • Bài thi gồm <b>Speaking (12p)</b> và <b>4 phần Writing</b>: Writing Part 1 (8p), Writing Part 2 - Email 1 (10p), Writing Part 2 - Email 2 (10p), Writing Part 3 - Essay (30p).<br>
+                • Bài thi gồm <b>Speaking (10p15s)</b> và <b>4 phần Writing</b>: Writing Part 1 (5p), Writing Part 2 - Email 1 (10p), Writing Part 2 - Email 2 (10p), Writing Part 3 - Essay (30p).<br>
                 • Hệ thống tự động khóa ở chế độ <b>Toàn màn hình</b>.<br>
                 • Tuyệt đối không thoát toàn màn hình hoặc chuyển sang tab/ứng dụng khác. Nếu vi phạm <b>2 lần</b>, hệ thống sẽ tự động thu bài ngay lập tức.
             </div>
@@ -591,7 +591,7 @@
             <!-- Nạp sẵn video Google Drive từ đầu -->
             <iframe 
                 id="speaking-video" 
-                src="https://drive.google.com/file/d/1NCc1vj_rpamlIABNwMRVeT7G44D8k5Gh/preview" 
+                src="https://drive.google.com/file/d/1QP1yvL3bdWomQCMVkYDHkM_koILMzrXx/preview" 
                 allow="autoplay; encrypted-media; fullscreen">
             </iframe>
             <!-- Che nút mở tab mới ở góc phải trên -->
@@ -605,11 +605,11 @@
     <div id="part3" class="screen">
         <div class="split-container">
             <div class="left-pane">
-                <iframe src="https://docs.google.com/document/d/1a6ZTQkZRa8Bfp-K9FCldV2cALJzQMYRFSvEmeUp623Q/preview"></iframe>
+                <iframe src="https://docs.google.com/document/d/19uQGqCwS4czMDWQZVoQouN1HMN__2OhovVT_XF7nrew/preview"></iframe>
             </div>
             <div class="right-pane">
                 <h3>WRITING PART 1 (PHẦN 1/4)</h3>
-                <p class="hint">Quan sát đề bài bên trái và điền đáp án tương ứng vào 5 câu bên dưới (Thời gian: 8 phút).</p>
+                <p class="hint">Quan sát đề bài bên trái và điền đáp án tương ứng vào 5 câu bên dưới (Thời gian: 5 phút).</p>
 
                 <div class="question-block">
                     <label>Question 1:</label>
@@ -639,7 +639,7 @@
     <div id="part4" class="screen">
         <div class="split-container">
             <div class="left-pane">
-                <iframe src="https://docs.google.com/document/d/15Aen3aNQJ09qo1miAGqcRBqjFPoUyK9k96fhau_JhLo/preview"></iframe>
+                <iframe src="https://docs.google.com/document/d/1Btb5X_0Rr9te2n77QiQfborgRA183bdYZhPZ1uFz7iY/preview"></iframe>
             </div>
             <div class="right-pane">
                 <h3>WRITING PART 2: WRITE AN EMAIL - ĐỀ 1 (PHẦN 2/4)</h3>
@@ -660,7 +660,7 @@
     <div id="part5" class="screen">
         <div class="split-container">
             <div class="left-pane">
-                <iframe src="https://docs.google.com/document/d/1svzc9FNIpBSX0U4xDlyE-QpRNtuoB-oziJWu-x9SXYw/preview"></iframe>
+                <iframe src="https://docs.google.com/document/d/1EXJ2vq3HMLw9eHxRKoXvbchIpmnj3puafGGWYOgYFYs/preview"></iframe>
             </div>
             <div class="right-pane">
                 <h3>WRITING PART 2: WRITE AN EMAIL - ĐỀ 2 (PHẦN 3/4)</h3>
@@ -681,7 +681,7 @@
     <div id="part6" class="screen">
         <div class="split-container">
             <div class="left-pane">
-                <iframe src="https://docs.google.com/document/d/1dZscZFipf7pH1lqOieGK2WiC5HhX5EvnmUyrFI6VVU4/preview"></iframe>
+                <iframe src="https://docs.google.com/document/d/1wXfx3KyLZuc3-AS8f8Rxa-2wqvW06E8BMyHclLkSq8Y/preview"></iframe>
             </div>
             <div class="right-pane">
                 <h3>WRITING PART 3: WRITE AN OPINION ESSAY (PHẦN 4/4)</h3>
@@ -742,8 +742,8 @@
         const TEACHER_SKIP_PIN = "4869"; // Mã PIN giáo viên để bỏ qua phần Speaking
 
         // --- CẤU HÌNH THỜI GIAN (Đơn vị: Giây) ---
-        const TIME_PART_2 = 12 * 60;     // 12 phút = 720 giây (Speaking)
-        const TIME_PART_3 = 8 * 60;      // 8 phút = 480 giây (Writing Part 1)
+        const TIME_PART_2 = 10 * 60 + 0.25 * 60;     // 10 phút 15 giây = 615 giây (Speaking)
+        const TIME_PART_3 = 5 * 60;      // 5 phút = 300 giây (Writing Part 1)
         const TIME_PART_4 = 10 * 60;     // 10 phút = 600 giây (Writing Part 2 - Email 1)
         const TIME_PART_5 = 10 * 60;     // 10 phút = 600 giây (Writing Part 2 - Email 2)
         const TIME_PART_6 = 30 * 60;     // 30 phút = 1800 giây (Writing Part 3 - Essay)
